@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Local Ollama Chat
+Comment=Chat with local Ollama models
+Exec="/home/p/Desktop/ Engineer Projects/12-Local agents/LocalOllamaChat"
+Icon=/home/p/Desktop/ Engineer Projects/12-Local agents/assets/llama-icon.png
+Terminal=false
+Categories=Development;Utility;
+StartupNotify=true
